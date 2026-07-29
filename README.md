@@ -1,8 +1,10 @@
 <h3 align="center">ifBars</h3>
 <p align="center">C# • developer tooling • Unity modding • security research</p>
+<p align="center">Founder &amp; Lead Developer at <a href="https://barsstudio.com/">Bars Studio</a></p>
 
 <p align="center">
   <a href="https://ifbars.github.io">website</a> •
+  <a href="https://barsstudio.com/">studio</a> •
   <a href="https://github.com/ifBars?tab=repositories">repositories</a>
 </p>
 
