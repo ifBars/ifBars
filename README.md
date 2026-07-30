@@ -1,6 +1,6 @@
 <h3 align="center">ifBars</h3>
 <p align="center">C# • developer tooling • Unity modding • security research</p>
-<p align="center">Founder &amp; Lead Developer at <a href="https://barsstudio.com/">Bars Studio</a></p>
+<p align="center">Independent software engineer building Unity, security, and developer tools through <a href="https://barsstudio.com/">Bars Studio</a></p>
 
 <p align="center">
   <a href="https://ifbars.github.io">website</a> •
