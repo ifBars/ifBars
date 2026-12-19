@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">ifBars</title>
+  <desc id="d">ifBars, independent software engineer. Game technology, developer tooling, and security. The bars on the right spell "ifBars" in ASCII, one bar per bit (tall = 1, short = 0), with each byte's hex value and decoded character beneath it.</desc>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="#f3f0e8" stroke="#e2ddd0"/>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#3b3c3c">
+    <text x="64" y="84" font-size="16" letter-spacing="3.2">INDEPENDENT SOFTWARE ENGINEER</text>
+    <text x="64" y="226" font-size="23">Game technology, developer tooling, and security.</text>
+  </g>
+  <text x="60" y="176" font-family="Georgia, 'Times New Roman', Times, serif" font-size="96" fill="#101010" letter-spacing="-1">ifBars</text>
+  <g>
+    <rect x="638" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="647" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="656" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="665" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="674" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="683" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="692" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="701" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="724" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="733" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="742" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="751" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="760" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="769" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="778" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="787" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="810" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="819" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="828" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="837" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="846" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="855" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="864" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="873" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="896" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="905" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="914" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="923" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="932" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="941" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="950" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="959" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="982" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="991" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="1000" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="1009" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="1018" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="1027" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="1036" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="1045" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="1068" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="1077" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="1086" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="1095" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="1104" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="1113" y="162" width="5" height="34" rx="1" fill="#b9c3c9"/>
+    <rect x="1122" y="84" width="5" height="112" rx="1" fill="#183246"/>
+    <rect x="1131" y="84" width="5" height="112" rx="1" fill="#183246"/>
+  </g>
+  <rect x="638" y="202" width="498" height="1" fill="#d5d0c3"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="15" fill="#6b6f72" letter-spacing="1">
+    <text x="672" y="224" text-anchor="middle">0x69</text>
+    <text x="758" y="224" text-anchor="middle">0x66</text>
+    <text x="844" y="224" text-anchor="middle">0x42</text>
+    <text x="930" y="224" text-anchor="middle">0x61</text>
+    <text x="1016" y="224" text-anchor="middle">0x72</text>
+    <text x="1102" y="224" text-anchor="middle">0x73</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="26" fill="#101010">
+    <text x="672" y="258" text-anchor="middle">i</text>
+    <text x="758" y="258" text-anchor="middle">f</text>
+    <text x="844" y="258" text-anchor="middle">B</text>
+    <text x="930" y="258" text-anchor="middle">a</text>
+    <text x="1016" y="258" text-anchor="middle">r</text>
+    <text x="1102" y="258" text-anchor="middle">s</text>
+  </g>
+</svg>
